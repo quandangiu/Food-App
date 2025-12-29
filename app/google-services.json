@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "556829695349",
+    "firebase_url": "https://login-3d18d-default-rtdb.firebaseio.com",
+    "project_id": "login-3d18d",
+    "storage_bucket": "login-3d18d.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:556829695349:android:2208517c549531a4d4073c",
+        "android_client_info": {
+          "package_name": "com.example.login"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAZgfCsCyzUNwcASuP3SVsiiWcaT9xNRKk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
