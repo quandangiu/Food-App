@@ -342,12 +342,12 @@ Dự án này được cấp phép dưới [MIT License](LICENSE) - xem file [LI
 
 ## 👨‍💻 Tác giả
 
-**Quan** - [GitHub](https://github.com/yourusername)
+**Quandangiu** - [GitHub](https://github.com/quandangiu)
 
 ## 📧 Liên hệ
 
-- Email: your.email@example.com
-- GitHub Issues: [Tạo issue mới](https://github.com/yourusername/login-app/issues)
+- Email: quandinh3011.@gmail.com
+- GitHub Issues: [Tạo issue mới](https://github.com/quandangiu/login-app/issues)
 
 ## 🙏 Cảm ơn
 
@@ -360,3 +360,4 @@ Dự án này được cấp phép dưới [MIT License](LICENSE) - xem file [LI
 **⭐ Nếu bạn thấy hữu ích, hãy star repository này!**
 
 #
+
